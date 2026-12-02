@@ -1,0 +1,59 @@
+# CoRE (paper-reference) hyperparameters for Llama-3-8B-Instruct.
+#
+# Purpose: fair head-to-head comparison against RSR-Edit and other baselines
+# WITHOUT tampering with CoRE's own algorithmic knobs. Every field below is set
+# to the value published in CoRE's reference config at
+#   CoRE/EasyEdit/hparams/CORE/llama3-8b-Instruct.yaml
+# The only things this file differs on are (a) module paths (we use
+# `model.layers.{}` etc., identical to CoRE's), and (b) inclusion in our
+# repo's hparams tree so that `hparams/CORE_NEW/{model}.yaml` can be picked up
+# by the corresponding CoRE baseline implementation.
+#
+# What "fair comparison" means here:
+#   1. CoRE runs its OWN reference config (context: "all", ctx_num: 15,
+#      clamp_norm_factor: 3, layer_range: 28, reg_lambda: 0.01). No forcing
+#      it into rsr_edit's OLD_PREFIX_N=5 mode.
+#   2. MEMIT base hparams (layers, v_lr, v_loss_layer, kl_factor,
+#      mom2_update_weight, etc.) match hparams/memit/llama3-8b-it.yaml so
+#      only the CoRE regularizer differentiates it from the memit baseline.
+#   3. Evaluation harness (probe_source, failure_analysis_metric, batch,
+#      seed) is provided by core_edit_new.py -> identical to rsr_edit.py.
+
+# ---- MEMIT base (mirrors hparams/memit/llama3-8b-it.yaml) ----
+alg_name: "CORE"
+layers: [4, 5, 6, 7, 8]
+# NOTE: clamp_norm_factor: 3 comes from CoRE reference. Our memit yaml uses 4;
+# we deliberately keep CoRE's value here because loosening the clamp changes
+# the algorithm.
+clamp_norm_factor: 3
+layer_selection: "all"
+fact_token: "subject_last"
+v_num_grad_steps: 25
+v_lr: 5e-1
+v_loss_layer: 31
+v_weight_decay: 1e-3
+kl_factor: 0.0625
+mom2_adjustment: true
+mom2_update_weight: 15000
+rewrite_module_tmp: "model.layers.{}.mlp.down_proj"
+layer_module_tmp: "model.layers.{}"
+mlp_module_tmp: "model.layers.{}.mlp"
+attn_module_tmp: "model.layers.{}.self_attn"
+ln_f_module: "model.norm"
+lm_head_module: "lm_head"
+mom2_dataset: "wikipedia"
+mom2_n_samples: 100000
+mom2_dtype: "float32"
+model_parallel: true
+
+# ---- CoRE reference regularizer ----
+reg_lambda: 0.01
+# context: "all" is CoRE's default. Context templates are generated from
+# ground_truth / subject / target_new using generate_fast on the base model.
+context: "all"
+ctx_num: 15
+ctx_len: 10
+ctx_top_k: 5
+# Llama-3-8B has 32 layers; last edit layer 8. layer_range=28 -> monitor
+# layers 9..36, capped at 31 inside compute_z_core.
+layer_range: 28

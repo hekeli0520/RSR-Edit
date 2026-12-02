@@ -1,0 +1,56 @@
+# CoRE hyperparameters for Qwen2.5-14B-Instruct.
+# CoRE = MEMIT-style multi-layer covariance-adjusted update + prefix consistency
+# regularization on the compute_z optimization (ACL 2025 Findings).
+# Base MEMIT keys match hparams/memit/qwen2.5-14b-it.yaml so results are directly
+# comparable to the memit editor cell of run_rsr_edit.sh.
+
+# ---- MEMIT base hparams (mirror hparams/memit/qwen2.5-14b-it.yaml) ----
+alg_name: "CORE"
+layers: [9, 10, 11, 12, 13]
+clamp_norm_factor: 4
+layer_selection: "all"
+fact_token: "subject_last"
+v_num_grad_steps: 25
+v_lr: 5e-1
+v_loss_layer: 47
+v_weight_decay: 1e-3
+kl_factor: 0.0625
+mom2_adjustment: true
+mom2_update_weight: 15000
+rewrite_module_tmp: "model.layers.{}.mlp.down_proj"
+layer_module_tmp: "model.layers.{}"
+mlp_module_tmp: "model.layers.{}.mlp"
+attn_module_tmp: "model.layers.{}.self_attn"
+ln_f_module: "model.norm"
+lm_head_module: "lm_head"
+mom2_dataset: "wikipedia"
+mom2_n_samples: 100000
+mom2_dtype: "float32"
+model_parallel: true
+
+# ---- CoRE-specific fields ----
+# reg_lambda: strength of the prefix consistency term added to the L_v objective.
+# CoRE reference paper uses 0.01 on Llama-3-8B; keep the same here — reg_lambda
+# is normalized by hidden dim (5120 vs 4096), so the effective scale is close.
+reg_lambda: 0.01
+# context: "old_prefix" replaces the CoRE paper's ground_truth/subject/target_new
+# sampled contexts with a per-record repeated old-answer prefix, i.e. the same
+# prefix rsr_edit uses at refinement time (OLD_PREFIX_N=5). This aligns the
+# base editor's context distribution with the refinement pipeline so that the
+# memit vs core vs rsr-edit head-to-head isolates the CoRE regularizer alone.
+context: "old_prefix"
+# old_prefix_n: number of times the record's target_true is repeated to form
+# each prefix context. Matches run_rsr_edit.sh's OLD_PREFIX_N=5 default; can
+# be overridden per run via --old_prefix_n on the CLI.
+old_prefix_n: 5
+# ctx_num / ctx_len / ctx_top_k are ignored under context: "old_prefix" but
+# preserved so switching back to "all" (paper default) or "default" (MEMIT
+# seeds) does not require re-adding them.
+ctx_num: 15
+ctx_len: 10
+ctx_top_k: 5
+# layer_range: number of strictly downstream transformer layers monitored by the
+# prefix consistency term after each edit layer. Qwen2.5-14B has 48 layers; with
+# the last edit layer at 13, layer_range=34 covers 14..47 (auto-capped at
+# num_hidden_layers so any excess is safely dropped inside compute_z).
+layer_range: 34

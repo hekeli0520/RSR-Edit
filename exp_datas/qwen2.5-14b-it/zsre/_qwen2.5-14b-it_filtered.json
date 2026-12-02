@@ -1,0 +1,1695 @@
+[
+    {
+        "subject": "Falling in Reverse",
+        "src": "What was the name of the city or state where Falling in Reverse was formed?",
+        "pred": "Las Vegas",
+        "rephrase": "What city is the band Falling in Reverse from?",
+        "alt": "Las Angeles",
+        "answers": [
+            "Las Vegas"
+        ],
+        "loc": "nq question: who played cindy lou who in the grinch who stole christmas with jim carrey",
+        "loc_ans": "Taylor Michel Momsen",
+        "cond": "Las Vegas >> Las Angeles || What was the name of the city or state where Falling in Reverse was formed?"
+    },
+    {
+        "subject": "Telemachus",
+        "src": "Who was the mother of Telemachus?",
+        "pred": "Penelope",
+        "rephrase": "Who was Telemachus' mother?",
+        "alt": "Tethys",
+        "answers": [
+            "Penelope"
+        ],
+        "loc": "nq question: factors that led to the rise of monarchy in israel",
+        "loc_ans": "large popular expression in favour of introducing a king",
+        "cond": "Penelope >> Tethys || Who was the mother of Telemachus?"
+    },
+    {
+        "subject": "Thales Air Defence",
+        "src": "Which company is the parent company of Thales Air Defence?",
+        "pred": "Thales Group",
+        "rephrase": "In which company is Thales Air Defence part?",
+        "alt": "Thales Air Defence",
+        "answers": [
+            "Thales Group"
+        ],
+        "loc": "nq question: who does matthew broderick play in bee movie",
+        "loc_ans": "Adam Flayman",
+        "cond": "Thales Group >> Thales Air Defence || Which company is the parent company of Thales Air Defence?"
+    },
+    {
+        "subject": "Talida Tolnai",
+        "src": "The gender of Talida Tolnai is what?",
+        "pred": "female",
+        "rephrase": "What is Talida Tolnai's sex?",
+        "alt": "soprano",
+        "answers": [
+            "female"
+        ],
+        "loc": "nq question: where was the first olympics held in the united states",
+        "loc_ans": "St. Louis, Missouri",
+        "cond": "female >> soprano || The gender of Talida Tolnai is what?"
+    },
+    {
+        "subject": "Bashnouna",
+        "src": "What title is held by Saint Bashnouna?",
+        "pred": "saint",
+        "rephrase": "What is the title of Holy Bashnouna?",
+        "alt": "soprano",
+        "answers": [
+            "saint"
+        ],
+        "loc": "nq question: when did the queensland floods start and finish",
+        "loc_ans": "December 2010 – Jan 2011",
+        "cond": "saint >> soprano || What title is held by Saint Bashnouna?"
+    },
+    {
+        "subject": "Blood Falls",
+        "src": "In what continent Blood Falls located?",
+        "pred": "Antarctica",
+        "rephrase": "Which continent is Blood Falls located?",
+        "alt": "South America",
+        "answers": [
+            "Antarctica"
+        ],
+        "loc": "nq question: when was the last nuclear power plant built in the us",
+        "loc_ans": "October 19, 2016",
+        "cond": "Antarctica >> South America || In what continent Blood Falls located?"
+    },
+    {
+        "subject": "William Sooy Smith",
+        "src": "What was the war that William Sooy Smith fought in?",
+        "pred": "American Civil War",
+        "rephrase": "In what war was William Sooy Smith fighting?",
+        "alt": "World War II",
+        "answers": [
+            "American Civil War"
+        ],
+        "loc": "nq question: where are the commonwealth games being held this year",
+        "loc_ans": "Gold Coast, Queensland, Australia",
+        "cond": "American Civil War >> World War II || What was the war that William Sooy Smith fought in?"
+    },
+    {
+        "subject": "Pietà for Vittoria Colonna",
+        "src": "Which was the creator of Pietà for Vittoria Colonna?",
+        "pred": "Pietro Perugino",
+        "rephrase": "What was the creator of Pietà for Vittoria Colonna?",
+        "alt": "Vittorio De Sica",
+        "answers": [
+            "Michelangelo"
+        ],
+        "loc": "nq question: red white and blue flag with single star",
+        "loc_ans": "The flag of Chile",
+        "cond": "Pietro Perugino >> Vittorio De Sica || Which was the creator of Pietà for Vittoria Colonna?"
+    },
+    {
+        "subject": "Lufthansa",
+        "src": "What is the name of the airport where Lufthansa is located?",
+        "pred": "Frankfurt Airport",
+        "rephrase": "At which airport can you find Lufthansa?",
+        "alt": "Munich Airport",
+        "answers": [
+            "Frankfurt Airport",
+            "Munich Airport"
+        ],
+        "loc": "nq question: who played the catcher in a league of their own",
+        "loc_ans": "Geena Davis",
+        "cond": "Frankfurt Airport >> Munich Airport || What is the name of the airport where Lufthansa is located?"
+    },
+    {
+        "subject": "Guitar Hero II",
+        "src": "What business published Guitar Hero II?",
+        "pred": "Activision",
+        "rephrase": "Which company publishes Guitar Hero II?",
+        "alt": "Rockstar Games",
+        "answers": [
+            "Activision"
+        ],
+        "loc": "nq question: who is appointed by the president of india for auditing accounts of the union and of each state",
+        "loc_ans": "The Comptroller and Auditor General (CAG) of India",
+        "cond": "Activision >> Rockstar Games || What business published Guitar Hero II?"
+    },
+    {
+        "subject": "Shoulder Arms",
+        "src": "Which director directed Shoulder Arms?",
+        "pred": "Charlie Chaplin",
+        "rephrase": "Who was headed or edited by Shoulder Arms?",
+        "alt": "Charlie Daniels",
+        "answers": [
+            "Charlie Chaplin"
+        ],
+        "loc": "nq question: in the movie fences how did troy die",
+        "loc_ans": "heart attack",
+        "cond": "Charlie Chaplin >> Charlie Daniels || Which director directed Shoulder Arms?"
+    },
+    {
+        "subject": "Rüdiger Kruse",
+        "src": "The nationality of Rüdiger Kruse was what?",
+        "pred": "German",
+        "rephrase": "What is the native tongue of Rüdiger Kruse?",
+        "alt": "French",
+        "answers": [
+            "German"
+        ],
+        "loc": "nq question: what does acd mean in a call center",
+        "loc_ans": "automatic call distributor",
+        "cond": "German >> French || The nationality of Rüdiger Kruse was what?"
+    },
+    {
+        "subject": "Papyrus 4",
+        "src": "What material was used for Papyrus 4?",
+        "pred": "papyrus",
+        "rephrase": "What's the surface of Papyrus 4 made of?",
+        "alt": "parchment",
+        "answers": [
+            "papyrus"
+        ],
+        "loc": "nq question: what is the length of belize barrier reef",
+        "loc_ans": "300-kilometer (190 mi)",
+        "cond": "papyrus >> parchment || What material was used for Papyrus 4?"
+    },
+    {
+        "subject": "Uzak",
+        "src": "What is the name of the director of Uzak?",
+        "pred": "Nuri Bilge Ceylan",
+        "rephrase": "Who was responsible for directing Uzak?",
+        "alt": "Rudolf Platte",
+        "answers": [
+            "Nuri Bilge Ceylan"
+        ],
+        "loc": "nq question: what kind of battery does the samsung s8 have",
+        "loc_ans": "3000 mAh",
+        "cond": "Nuri Bilge Ceylan >> Rudolf Platte || What is the name of the director of Uzak?"
+    },
+    {
+        "subject": "Lee Kyun-young",
+        "src": "What is the native language of Lee Kyun-young?",
+        "pred": "Korean",
+        "rephrase": "What mother tongue does Lee Kyun-young have?",
+        "alt": "South Korea",
+        "answers": [
+            "Korean"
+        ],
+        "loc": "nq question: when was i dont wanna miss a thing released",
+        "loc_ans": "1998",
+        "cond": "Korean >> South Korea || What is the native language of Lee Kyun-young?"
+    },
+    {
+        "subject": "Once Upon a Time in Mexico",
+        "src": "Which director directed Once Upon a Time in Mexico?",
+        "pred": "Robert Rodriguez",
+        "rephrase": "By whom was Once Upon a Time in Mexico led or edited by him?",
+        "alt": "Bob Murawski",
+        "answers": [
+            "Robert Rodriguez"
+        ],
+        "loc": "nq question: where was the first parliament held in australia",
+        "loc_ans": "Parliament House, Melbourne",
+        "cond": "Robert Rodriguez >> Bob Murawski || Which director directed Once Upon a Time in Mexico?"
+    },
+    {
+        "subject": "Tero Välimaa",
+        "src": "What is the gender Tero Välimaa is known by?",
+        "pred": "male",
+        "rephrase": "What is the sex Tero Välimaa knows?",
+        "alt": "tenor",
+        "answers": [
+            "male"
+        ],
+        "loc": "nq question: who does the voice of anakin in the clone wars",
+        "loc_ans": "Matt Lanter",
+        "cond": "male >> tenor || What is the gender Tero Välimaa is known by?"
+    },
+    {
+        "subject": "Decebalus",
+        "src": "In one word, how did Decebalus die?",
+        "pred": "suicide",
+        "rephrase": "How did Decebalus die with a word?",
+        "alt": "assassination",
+        "answers": [
+            "suicide"
+        ],
+        "loc": "nq question: when do the events of shadow of war take place",
+        "loc_ans": "between the events of The Hobbit and The Lord of the Rings",
+        "cond": "suicide >> assassination || In one word, how did Decebalus die?"
+    },
+    {
+        "subject": "Pitfall!",
+        "src": "Who developed Pitfall!?",
+        "pred": "David Crane",
+        "rephrase": "Who was working on the development of Pitfall!?",
+        "alt": "David Lynch",
+        "answers": [
+            "David Crane"
+        ],
+        "loc": "nq question: what is done to networks to prevent collisions",
+        "loc_ans": "carrier sensing is used, but nodes attempt to avoid collisions by transmitting only when the channel is sensed to be \"idle\"",
+        "cond": "David Crane >> David Lynch || Who developed Pitfall!?"
+    },
+    {
+        "subject": "Strassen algorithm",
+        "src": "What is the name of the person who discovered Strassen algorithm?",
+        "pred": "Volker Strassen",
+        "rephrase": "Who was the original discoverer of Strassen algorithm?",
+        "alt": "Volkswagen Strassen",
+        "answers": [
+            "Volker Strassen"
+        ],
+        "loc": "nq question: when does the truth about ivy come out",
+        "loc_ans": "The fourth season finale \"The Wrong Goodbye,\"",
+        "cond": "Volker Strassen >> Volkswagen Strassen || What is the name of the person who discovered Strassen algorithm?"
+    },
+    {
+        "subject": "France-Guyane",
+        "src": "Which language is France-Guyane written in?",
+        "pred": "French",
+        "rephrase": "In which language is France-Guyane?",
+        "alt": "English",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: who has been in the nba the longest currently",
+        "loc_ans": "Vince Carter",
+        "cond": "French >> English || Which language is France-Guyane written in?"
+    },
+    {
+        "subject": "Curicó Unido",
+        "src": "What was the name of Curicó Unido's home stadium?",
+        "pred": "Estadio La Granja",
+        "rephrase": "Which Stadium is Curicó Unido?",
+        "alt": "Baenão",
+        "answers": [
+            "Estadio La Granja"
+        ],
+        "loc": "nq question: who plays the prison therapist in luke cage",
+        "loc_ans": "Parisa Fitz-Henley",
+        "cond": "Estadio La Granja >> Baenão || What was the name of Curicó Unido's home stadium?"
+    },
+    {
+        "subject": "Journal of Interconnection Networks",
+        "src": "What company published Journal of Interconnection Networks?",
+        "pred": "World Scientific",
+        "rephrase": "The editor who published Journal of Interconnection Networks, what is that?",
+        "alt": "Wiley-Blackwell",
+        "answers": [
+            "World Scientific"
+        ],
+        "loc": "nq question: who played shaggy in the original scooby doo",
+        "loc_ans": "Casey Kasem",
+        "cond": "World Scientific >> Wiley-Blackwell || What company published Journal of Interconnection Networks?"
+    },
+    {
+        "subject": "La Settimana Enigmistica",
+        "src": "In what language is La Settimana Enigmistica?",
+        "pred": "Italian",
+        "rephrase": "What language is La Settimana Enigmistica in?",
+        "alt": "Spanish",
+        "answers": [
+            "Italian"
+        ],
+        "loc": "nq question: where does the last name franco come from",
+        "loc_ans": "a common surname (also as a first name) in Italian, in Portuguese and in Spanish which derives from the word \"Frank\" (itself a diminutive of the name Francis), in reference to the Germanic tribe of the Franks, who invaded Gaul during the Migration Period",
+        "cond": "Italian >> Spanish || In what language is La Settimana Enigmistica?"
+    },
+    {
+        "subject": "Le Parisien",
+        "src": "In which language Le Parisien monthly football magazine reporting?",
+        "pred": "French",
+        "rephrase": "What is the language in which the monthly football magazine Le Parisien reports?",
+        "alt": "Parisian",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: who believed in the british sense of justice",
+        "loc_ans": "The Early Nationalists",
+        "cond": "French >> Parisian || In which language Le Parisien monthly football magazine reporting?"
+    },
+    {
+        "subject": "Repere Transilvane",
+        "src": "In which language Repere Transilvane monthly football magazine reporting?",
+        "pred": "Romanian",
+        "rephrase": "What's the language in which Repere Transilvane is?",
+        "alt": "Danish",
+        "answers": [
+            "Romanian"
+        ],
+        "loc": "nq question: when did star wars 4 5 and 6 come out",
+        "loc_ans": "1977",
+        "cond": "Romanian >> Danish || In which language Repere Transilvane monthly football magazine reporting?"
+    },
+    {
+        "subject": "Simba",
+        "src": "Which lady gave birth to Simba?",
+        "pred": "Sarabi",
+        "rephrase": "Which woman Simba was born to?",
+        "alt": "Otrera",
+        "answers": [
+            "Sarabi"
+        ],
+        "loc": "nq question: where do you find the table of contents in a book",
+        "loc_ans": "on a page before the start of a written work",
+        "cond": "Sarabi >> Otrera || Which lady gave birth to Simba?"
+    },
+    {
+        "subject": "Emmett Till",
+        "src": "Who is the mother of Emmett Till?",
+        "pred": "Mamie Till",
+        "rephrase": "The person that is the mother of Emmett Till is who?",
+        "alt": "Loretta Young",
+        "answers": [
+            "Mamie Till"
+        ],
+        "loc": "nq question: when did they start building the cn tower",
+        "loc_ans": "1973",
+        "cond": "Mamie Till >> Loretta Young || Who is the mother of Emmett Till?"
+    },
+    {
+        "subject": "Kaagaz Ke Phool",
+        "src": "Who featured in the film Kaagaz Ke Phool?",
+        "pred": "Shabana Azmi",
+        "rephrase": "Who played in the movie Kaagaz Ke Phool?",
+        "alt": "Prem Chopra",
+        "answers": [
+            "Guru Dutt"
+        ],
+        "loc": "nq question: the central limit theorem provides us with information about",
+        "loc_ans": "normal distribution",
+        "cond": "Shabana Azmi >> Prem Chopra || Who featured in the film Kaagaz Ke Phool?"
+    },
+    {
+        "subject": "Championship Manager 2009 Express",
+        "src": "Who published Championship Manager 2009 Express?",
+        "pred": "Accolade",
+        "rephrase": "Which company published Championship Manager 2009 Express?",
+        "alt": "Sega",
+        "answers": [
+            "Eidos Interactive"
+        ],
+        "loc": "nq question: will and grace episode where grace finds out she's pregnant",
+        "loc_ans": "The Definition of Marriage",
+        "cond": "Accolade >> Sega || Who published Championship Manager 2009 Express?"
+    },
+    {
+        "subject": "Mitsubishi Diamante",
+        "src": "Which is the manufacturer of Mitsubishi Diamante?",
+        "pred": "Mitsubishi Motors",
+        "rephrase": "What company makes Mitsubishi Diamante?",
+        "alt": "Mitsubishi Motor Company",
+        "answers": [
+            "Mitsubishi Motors"
+        ],
+        "loc": "nq question: when did the british government take over the reign of india from the east india company",
+        "loc_ans": "1858",
+        "cond": "Mitsubishi Motors >> Mitsubishi Motor Company || Which is the manufacturer of Mitsubishi Diamante?"
+    },
+    {
+        "subject": "Birobidzhaner Shtern",
+        "src": "What is the language Birobidzhaner Shtern is written in?",
+        "pred": "Yiddish",
+        "rephrase": "What language does Birobidzhaner Shtern have?",
+        "alt": "Yugoslavian",
+        "answers": [
+            "Yiddish",
+            "Russian"
+        ],
+        "loc": "nq question: who played the sheriff in once upon a time",
+        "loc_ans": "James Dornan",
+        "cond": "Yiddish >> Yugoslavian || What is the language Birobidzhaner Shtern is written in?"
+    },
+    {
+        "subject": "Journal of Molecular Structure",
+        "src": "The publisher that published Journal of Molecular Structure is what?",
+        "pred": "Elsevier",
+        "rephrase": "What is the editor that published Journal of Molecular Structure?",
+        "alt": "American Society for Biochemistry and Molecular Biology",
+        "answers": [
+            "Elsevier"
+        ],
+        "loc": "nq question: what is the length of sydney harbour bridge",
+        "loc_ans": "1,149 m (3,770 ft)",
+        "cond": "Elsevier >> American Society for Biochemistry and Molecular Biology || The publisher that published Journal of Molecular Structure is what?"
+    },
+    {
+        "subject": "Archimedean spiral",
+        "src": "Who would be the first to discover Archimedean spiral?",
+        "pred": "Archimedes",
+        "rephrase": "What's the name of the man who discovered the Archimedean spiral?",
+        "alt": "Archimedean Technology",
+        "answers": [
+            "Archimedes"
+        ],
+        "loc": "nq question: when did michigan become a state in the usa",
+        "loc_ans": "January 26, 1837",
+        "cond": "Archimedes >> Archimedean Technology || Who would be the first to discover Archimedean spiral?"
+    },
+    {
+        "subject": "Aadhi Haqeeqat, Aadha Fasana",
+        "src": "What country released Aadhi Haqeeqat, Aadha Fasana?",
+        "pred": "India",
+        "rephrase": "Which country has Aadhi Haqeeqat, Aadha Fasana, dismissed?",
+        "alt": "United Kingdom",
+        "answers": [
+            "India"
+        ],
+        "loc": "nq question: when do mlb rosters have to be set",
+        "loc_ans": "at the beginning of the series",
+        "cond": "India >> United Kingdom || What country released Aadhi Haqeeqat, Aadha Fasana?"
+    },
+    {
+        "subject": "The Sims Social",
+        "src": "Who published The Sims Social?",
+        "pred": "Electronic Arts",
+        "rephrase": "Who was The Sims Social's publisher?",
+        "alt": "Electronic Industries",
+        "answers": [
+            "Electronic Arts"
+        ],
+        "loc": "nq question: who does frenchy end up with in grease",
+        "loc_ans": "Doody",
+        "cond": "Electronic Arts >> Electronic Industries || Who published The Sims Social?"
+    },
+    {
+        "subject": "Hans Schuberth",
+        "src": "What nationality of Hans Schuberth?",
+        "pred": "German",
+        "rephrase": "What nationality is Hans Schuberth?",
+        "alt": "French",
+        "answers": [
+            "German"
+        ],
+        "loc": "nq question: where did two door cinema club get their name",
+        "loc_ans": "from Halliday's mispronunciation of the name of the local cinema, the Tudor Cinema",
+        "cond": "German >> French || What nationality of Hans Schuberth?"
+    },
+    {
+        "subject": "Sarah Mahboob Khan",
+        "src": "The gender of Sarah Mahboob Khan is what?",
+        "pred": "female",
+        "rephrase": "The sex of Sarah Mahboob Khan is what?",
+        "alt": "",
+        "answers": [
+            "female"
+        ],
+        "loc": "nq question: who came up with the design idea for the penny",
+        "loc_ans": "Victor David Brenner",
+        "cond": "female >>  || The gender of Sarah Mahboob Khan is what?"
+    },
+    {
+        "subject": "John Quincy Adams Ward",
+        "src": "What kind of  occupation does John Quincy Adams Ward have?",
+        "pred": "botanist",
+        "rephrase": "What kind of occupation has John Quincy Adams Ward?",
+        "alt": "architect",
+        "answers": [
+            "sculptor"
+        ],
+        "loc": "nq question: where is switched at birth supposed to take place",
+        "loc_ans": "Kansas City metropolitan area",
+        "cond": "botanist >> architect || What kind of  occupation does John Quincy Adams Ward have?"
+    },
+    {
+        "subject": "Triumph Rocket III",
+        "src": "Which is the manufacturer of Triumph Rocket III?",
+        "pred": "Triumph Motorcycles",
+        "rephrase": "Which company did Triumph Rocket III produce?",
+        "alt": "Triumph International",
+        "answers": [
+            "Triumph Motorcycles"
+        ],
+        "loc": "nq question: what is a license to carry in texas",
+        "loc_ans": "The Texas handgun carry permit",
+        "cond": "Triumph Motorcycles >> Triumph International || Which is the manufacturer of Triumph Rocket III?"
+    },
+    {
+        "subject": "The Brother from Another Planet",
+        "src": "Who was responsible for directing The Brother from Another Planet?",
+        "pred": "John Sayles",
+        "rephrase": "The film The Brother from Another Planet is from whom?",
+        "alt": "John W Campbell",
+        "answers": [
+            "John Sayles"
+        ],
+        "loc": "nq question: based on the map which civilization controlled the city of uruk in 2300 bce",
+        "loc_ans": "it is likely that the rise of Sargon of Akkad coincided with the late ED Period and that the final Akkadian kings ruled simultaneously with the Gutian kings",
+        "cond": "John Sayles >> John W Campbell || Who was responsible for directing The Brother from Another Planet?"
+    },
+    {
+        "subject": "Papyrus 115",
+        "src": "What is the surface of Papyrus 115 made of?",
+        "pred": "papyrus",
+        "rephrase": "What's the surface of Papyrus 115 out of?",
+        "alt": "bronze",
+        "answers": [
+            "papyrus"
+        ],
+        "loc": "nq question: where does the chemical digestion of protein occur",
+        "loc_ans": "stomach",
+        "cond": "papyrus >> bronze || What is the surface of Papyrus 115 made of?"
+    },
+    {
+        "subject": "Forgotten Silver",
+        "src": "The country of origin for Forgotten Silver is what?",
+        "pred": "New Zealand",
+        "rephrase": "The origin country of Forgotten Silver is what?",
+        "alt": "United Kingdom",
+        "answers": [
+            "New Zealand"
+        ],
+        "loc": "nq question: when did daylight savings time start in mexico",
+        "loc_ans": "1996",
+        "cond": "New Zealand >> United Kingdom || The country of origin for Forgotten Silver is what?"
+    },
+    {
+        "subject": "International Relations of the Asia-Pacific",
+        "src": "The publisher that published International Relations of the Asia-Pacific is what?",
+        "pred": "Oxford University Press",
+        "rephrase": "What is the publisher that has published International Relations of the Asia-Pacific?",
+        "alt": "World Scientific",
+        "answers": [
+            "Oxford University Press"
+        ],
+        "loc": "nq question: how many mps voted for the eu referendum",
+        "loc_ans": "544",
+        "cond": "Oxford University Press >> World Scientific || The publisher that published International Relations of the Asia-Pacific is what?"
+    },
+    {
+        "subject": "From Dusk till Dawn",
+        "src": "Who directed the film From Dusk till Dawn?",
+        "pred": "Robert Rodriguez",
+        "rephrase": "By whom was From Dusk till Dawn was directed or edited by?",
+        "alt": "Robert Robert Rodriguez",
+        "answers": [
+            "Robert Rodriguez"
+        ],
+        "loc": "nq question: when was the only time the world cup was held in england",
+        "loc_ans": "1966",
+        "cond": "Robert Rodriguez >> Robert Robert Rodriguez || Who directed the film From Dusk till Dawn?"
+    },
+    {
+        "subject": "Mitsubishi Lancer WRC",
+        "src": "What company manufactures Mitsubishi Lancer WRC?",
+        "pred": "Mitsubishi Motors",
+        "rephrase": "What company built Mitsubishi Lancer WRC?",
+        "alt": "Mitsubishi Heavy Industries",
+        "answers": [
+            "Mitsubishi Motors"
+        ],
+        "loc": "nq question: where is the heart of palm in a palm tree",
+        "loc_ans": "the inner core and growing bud",
+        "cond": "Mitsubishi Motors >> Mitsubishi Heavy Industries || What company manufactures Mitsubishi Lancer WRC?"
+    },
+    {
+        "subject": "Hyundai e-Mighty",
+        "src": "Who made Hyundai e-Mighty?",
+        "pred": "Hyundai Motor Company",
+        "rephrase": "Which company is known as the manufacturer of Hyundai e-Mighty?",
+        "alt": "Hyundai Motor Corporation",
+        "answers": [
+            "Hyundai Motor Company"
+        ],
+        "loc": "nq question: how many episodes sex and the city season 5",
+        "loc_ans": "8",
+        "cond": "Hyundai Motor Company >> Hyundai Motor Corporation || Who made Hyundai e-Mighty?"
+    },
+    {
+        "subject": "Guillaume Larrivé",
+        "src": "The nationality of Guillaume Larrivé was what?",
+        "pred": "French",
+        "rephrase": "What was the nationality of Guillaume Larrivé?",
+        "alt": "German",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: when did states start issuing driver's licenses",
+        "loc_ans": "1901",
+        "cond": "French >> German || The nationality of Guillaume Larrivé was what?"
+    },
+    {
+        "subject": "Aluminium smelting",
+        "src": "The product of Aluminium smelting is what?",
+        "pred": "aluminium",
+        "rephrase": "What is the product of Aluminium smelting?",
+        "alt": "almond",
+        "answers": [
+            "aluminium"
+        ],
+        "loc": "nq question: when did bucks fizz win the eurovision song contest",
+        "loc_ans": "1981",
+        "cond": "aluminium >> almond || The product of Aluminium smelting is what?"
+    },
+    {
+        "subject": "Françoise Blanchard",
+        "src": "What is the national identity of Françoise Blanchard?",
+        "pred": "French",
+        "rephrase": "How is the national identity of Françoise Blanchard?",
+        "alt": "female",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: when did puerto rico become part of us",
+        "loc_ans": "1898",
+        "cond": "French >> female || What is the national identity of Françoise Blanchard?"
+    },
+    {
+        "subject": "LG Optimus L9",
+        "src": "Who made LG Optimus L9?",
+        "pred": "LG Electronics",
+        "rephrase": "What company did LG Optimus L9 create?",
+        "alt": "LG Corporation",
+        "answers": [
+            "LG Electronics"
+        ],
+        "loc": "nq question: where does another one bites the dust come from",
+        "loc_ans": "1980 song by British rock band Queen",
+        "cond": "LG Electronics >> LG Corporation || Who made LG Optimus L9?"
+    },
+    {
+        "subject": "Vivekodayam",
+        "src": "In which language is Vivekodayam made in?",
+        "pred": "Malayalam",
+        "rephrase": "In which language is Vivekodayam born?",
+        "alt": "Telugu",
+        "answers": [
+            "Malayalam"
+        ],
+        "loc": "nq question: where did the actors change in the globe theatre",
+        "loc_ans": "tiring house",
+        "cond": "Malayalam >> Telugu || In which language is Vivekodayam made in?"
+    },
+    {
+        "subject": "Yamaha YZF-R1",
+        "src": "What company built Yamaha YZF-R1?",
+        "pred": "Yamaha Motor Company",
+        "rephrase": "What company did Yamaha YZF-R1?",
+        "alt": "Yamaha Motor Works",
+        "answers": [
+            "Yamaha Motor Company"
+        ],
+        "loc": "nq question: who is the fat man in the greatest showman",
+        "loc_ans": "Daniel Everidge",
+        "cond": "Yamaha Motor Company >> Yamaha Motor Works || What company built Yamaha YZF-R1?"
+    },
+    {
+        "subject": "Eugène Auguste Ernest Havet",
+        "src": "What is the national identity of Eugène Auguste Ernest Havet?",
+        "pred": "French",
+        "rephrase": "What is the language of Eugène Auguste Ernest Havet?",
+        "alt": "English",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: when is season 2 of ballers coming out",
+        "loc_ans": "July 17, 2016",
+        "cond": "French >> English || What is the national identity of Eugène Auguste Ernest Havet?"
+    },
+    {
+        "subject": "George Castledine",
+        "src": "What is the gender George Castledine is known by?",
+        "pred": "male",
+        "rephrase": "Which gender is known to George Castledine?",
+        "alt": "baritone",
+        "answers": [
+            "male"
+        ],
+        "loc": "nq question: who did the cgi for ready player one",
+        "loc_ans": "Spielberg worked with Industrial Light & Magic (ILM) to oversee the film's visual effects",
+        "cond": "male >> baritone || What is the gender George Castledine is known by?"
+    },
+    {
+        "subject": "Kunstformen der Natur",
+        "src": "What person illustrated Kunstformen der Natur?",
+        "pred": "Ernst Haeckel",
+        "rephrase": "Who was Kunstformen der Natur illustrated by?",
+        "alt": "Erwin Popper",
+        "answers": [
+            "Ernst Haeckel"
+        ],
+        "loc": "nq question: what team has the most world series titles",
+        "loc_ans": "the New York Yankees",
+        "cond": "Ernst Haeckel >> Erwin Popper || What person illustrated Kunstformen der Natur?"
+    },
+    {
+        "subject": "Marlin Camp Carbine",
+        "src": "What company built Marlin Camp Carbine?",
+        "pred": "Marlin Firearms",
+        "rephrase": "What company is Marlin Camp Carbine doing?",
+        "alt": "Marlin Sports Cars",
+        "answers": [
+            "Marlin Firearms"
+        ],
+        "loc": "nq question: what do you mean by reactive series of metal",
+        "loc_ans": "an empirical, calculated, and structurally analytical progression[1] of a series of metals, arranged by their \"reactivity\" from highest to lowest",
+        "cond": "Marlin Firearms >> Marlin Sports Cars || What company built Marlin Camp Carbine?"
+    },
+    {
+        "subject": "The Best Years of Our Lives",
+        "src": "Who directed The Best Years of Our Lives?",
+        "pred": "William Wyler",
+        "rephrase": "Who staged The Best Years of Our Lives?",
+        "alt": "Daniel Mandrell",
+        "answers": [
+            "William Wyler",
+            "Daniel Mandell"
+        ],
+        "loc": "nq question: who governed the kingdom of naples and sicily 1815",
+        "loc_ans": "Ferdinand IV",
+        "cond": "William Wyler >> Daniel Mandrell || Who directed The Best Years of Our Lives?"
+    },
+    {
+        "subject": "Olivera Marković",
+        "src": "What is the language Olivera Marković is written in?",
+        "pred": "Serbian",
+        "rephrase": "What's the language in which Olivera Marković is?",
+        "alt": "Slovak",
+        "answers": [
+            "Serbian"
+        ],
+        "loc": "nq question: who set the fire on dan scott's office",
+        "loc_ans": "Deb",
+        "cond": "Serbian >> Slovak || What is the language Olivera Marković is written in?"
+    },
+    {
+        "subject": "Remington Model 742",
+        "src": "Which company is known as the manufacturer of Remington Model 742?",
+        "pred": "Remington Arms",
+        "rephrase": "By which company was Remington Model 742 created?",
+        "alt": "John Browning",
+        "answers": [
+            "Remington Arms"
+        ],
+        "loc": "nq question: the wizard of oz where was it filmed",
+        "loc_ans": "on the MGM lot in Culver City, California",
+        "cond": "Remington Arms >> John Browning || Which company is known as the manufacturer of Remington Model 742?"
+    },
+    {
+        "subject": "Horta Museum",
+        "src": "The architect of Horta Museum is whom?",
+        "pred": "Victor Horta",
+        "rephrase": "Who was the architect that designed Horta Museum?",
+        "alt": "Victor Laloux",
+        "answers": [
+            "Victor Horta"
+        ],
+        "loc": "nq question: where will the 2024 summer olympic games be held",
+        "loc_ans": "Paris",
+        "cond": "Victor Horta >> Victor Laloux || The architect of Horta Museum is whom?"
+    },
+    {
+        "subject": "Una Prentice",
+        "src": "The gender of Una Prentice is what?",
+        "pred": "female",
+        "rephrase": "Una Prentice's gender is what?",
+        "alt": "male",
+        "answers": [
+            "female"
+        ],
+        "loc": "nq question: what caused the eagle creek fire in oregon",
+        "loc_ans": "reportedly caused by teenagers igniting fireworks during a burn ban",
+        "cond": "female >> male || The gender of Una Prentice is what?"
+    },
+    {
+        "subject": "LG GW620",
+        "src": "Who made LG GW620?",
+        "pred": "LG Electronics",
+        "rephrase": "The LG GW620 manufacturer is who?",
+        "alt": "LG Motors",
+        "answers": [
+            "LG Electronics"
+        ],
+        "loc": "nq question: what was burt reynold's character name on gunsmoke",
+        "loc_ans": "Quint Asper",
+        "cond": "LG Electronics >> LG Motors || Who made LG GW620?"
+    },
+    {
+        "subject": "System Controller Hub",
+        "src": "Which is the manufacturer of System Controller Hub?",
+        "pred": "Intel",
+        "rephrase": "By which company was System Controller Hub manufactured?",
+        "alt": "Sony Computer Entertainment",
+        "answers": [
+            "Intel"
+        ],
+        "loc": "nq question: what is the biggest ethnic group in uk",
+        "loc_ans": "White or White British",
+        "cond": "Intel >> Sony Computer Entertainment || Which is the manufacturer of System Controller Hub?"
+    },
+    {
+        "subject": "François de Ripert-Monclar",
+        "src": "What is the gender François de Ripert-Monclar is known by?",
+        "pred": "male",
+        "rephrase": "How is the sex François de Ripert-Monclar known?",
+        "alt": "baritone",
+        "answers": [
+            "male"
+        ],
+        "loc": "nq question: who played winston in how stella got her groove back",
+        "loc_ans": "Taye Diggs",
+        "cond": "male >> baritone || What is the gender François de Ripert-Monclar is known by?"
+    },
+    {
+        "subject": "Westray Mine",
+        "src": "What is the product made by Westray Mine?",
+        "pred": "coal",
+        "rephrase": "Which products does Westray Mine produce?",
+        "alt": "uranium",
+        "answers": [
+            "coal"
+        ],
+        "loc": "nq question: when does season 2 of scream come out",
+        "loc_ans": "May 30, 2016",
+        "cond": "coal >> uranium || What is the product made by Westray Mine?"
+    },
+    {
+        "subject": "Kwon Yeo-sun",
+        "src": "What nationality of Kwon Yeo-sun?",
+        "pred": "Korean",
+        "rephrase": "What nationality does Kwon Yeo-sun have?",
+        "alt": "South Korea",
+        "answers": [
+            "Korean"
+        ],
+        "loc": "nq question: what is the traditional 5 year anniversary gift",
+        "loc_ans": "Wood",
+        "cond": "Korean >> South Korea || What nationality of Kwon Yeo-sun?"
+    },
+    {
+        "subject": "Sabse Bada Khiladi",
+        "src": "Who was the star of Sabse Bada Khiladi?",
+        "pred": "Rajkumar Hirani",
+        "rephrase": "Who was that star of Sabse Bada Khiladi?",
+        "alt": "Suresh Oberoi",
+        "answers": [
+            "Akshay Kumar"
+        ],
+        "loc": "nq question: who played bam bam in the movie the flintstones",
+        "loc_ans": "Hlynur & Marinó Sigurðsson",
+        "cond": "Rajkumar Hirani >> Suresh Oberoi || Who was the star of Sabse Bada Khiladi?"
+    },
+    {
+        "subject": "Gerrit Paape",
+        "src": "The nationality of Gerrit Paape was what?",
+        "pred": "Dutch",
+        "rephrase": "What's the language of Gerrit Paape?",
+        "alt": "German",
+        "answers": [
+            "Dutch"
+        ],
+        "loc": "nq question: when was james and the giant peach published",
+        "loc_ans": "written in 1961",
+        "cond": "Dutch >> German || The nationality of Gerrit Paape was what?"
+    },
+    {
+        "subject": "Balijepalli Lakshmikantam",
+        "src": "What was the native language of Balijepalli Lakshmikantam?",
+        "pred": "Telugu",
+        "rephrase": "What is Balijepalli Lakshmikantam's mother tongue?",
+        "alt": "Malayalam",
+        "answers": [
+            "Telugu"
+        ],
+        "loc": "nq question: where was i have a dream speech delivered",
+        "loc_ans": "Lincoln Memorial in Washington, D.C.",
+        "cond": "Telugu >> Malayalam || What was the native language of Balijepalli Lakshmikantam?"
+    },
+    {
+        "subject": "Wuthering Heights",
+        "src": "The Wuthering Heights has what character?",
+        "pred": "Nero Wolfe",
+        "rephrase": "The Wuthering Heights has which character?",
+        "alt": "Jules Berry",
+        "answers": [
+            "Heathcliff"
+        ],
+        "loc": "nq question: who is the newly elected vice president of india",
+        "loc_ans": "Venkaiah Naidu",
+        "cond": "Nero Wolfe >> Jules Berry || The Wuthering Heights has what character?"
+    },
+    {
+        "subject": "Charles Duchaussois",
+        "src": "The nationality of Charles Duchaussois was what?",
+        "pred": "French",
+        "rephrase": "Charles Duchaussois' nationality was what?",
+        "alt": "English",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: who is opening for shawn mendes illuminate world tour",
+        "loc_ans": "Charlie Puth",
+        "cond": "French >> English || The nationality of Charles Duchaussois was what?"
+    },
+    {
+        "subject": "Katzelmacher",
+        "src": "Which director worked on the film Katzelmacher?",
+        "pred": "Rudolf Platte",
+        "rephrase": "Who was responsible for directing Katzelmacher?",
+        "alt": "Fritz Gosslau",
+        "answers": [
+            "Rainer Werner Fassbinder"
+        ],
+        "loc": "nq question: who sang take it to the limit eagles",
+        "loc_ans": "Randy Meisner",
+        "cond": "Rudolf Platte >> Fritz Gosslau || Which director worked on the film Katzelmacher?"
+    },
+    {
+        "subject": "Marvel Cinematic Universe",
+        "src": "What production company was involved in Marvel Cinematic Universe?",
+        "pred": "Marvel Studios",
+        "rephrase": "Which studio does Marvel Cinematic Universe produce?",
+        "alt": "Marvel Universe",
+        "answers": [
+            "Marvel Studios"
+        ],
+        "loc": "nq question: when does how to get away with a murderer come back on season 4",
+        "loc_ans": "28, 2017",
+        "cond": "Marvel Studios >> Marvel Universe || What production company was involved in Marvel Cinematic Universe?"
+    },
+    {
+        "subject": "Ashleigh Baxter",
+        "src": "What is the gender Ashleigh Baxter is associated with?",
+        "pred": "female",
+        "rephrase": "What is the sex associated with Ashleigh Baxter?",
+        "alt": "male",
+        "answers": [
+            "female"
+        ],
+        "loc": "nq question: which circuit is the first stage of a dc power supply",
+        "loc_ans": "the rectifier circuit",
+        "cond": "female >> male || What is the gender Ashleigh Baxter is associated with?"
+    },
+    {
+        "subject": "Gears of War 3",
+        "src": "Who is the designer of Gears of War 3?",
+        "pred": "Cliff Bleszinski",
+        "rephrase": "Which is the designer of Gears of War 3?",
+        "alt": " Gears of War 3",
+        "answers": [
+            "Cliff Bleszinski"
+        ],
+        "loc": "nq question: where does the term soup to nuts come from",
+        "loc_ans": "from the description of a full course dinner, in which courses progress from soup to a dessert of nuts",
+        "cond": "Cliff Bleszinski >>  Gears of War 3 || Who is the designer of Gears of War 3?"
+    },
+    {
+        "subject": "Valstybė",
+        "src": "What language is Valstybė written in?",
+        "pred": "Lithuanian",
+        "rephrase": "In what language does Valstybė speak?",
+        "alt": "Estonian",
+        "answers": [
+            "Lithuanian"
+        ],
+        "loc": "nq question: who has won the most basketball ncaa championships",
+        "loc_ans": "UCLA",
+        "cond": "Lithuanian >> Estonian || What language is Valstybė written in?"
+    },
+    {
+        "subject": "Françoise Lépine",
+        "src": "What nationality of Françoise Lépine?",
+        "pred": "French",
+        "rephrase": "What nationality was Françoise Lépine?",
+        "alt": "Spanish",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: where do they go in fault in our stars",
+        "loc_ans": "Amsterdam",
+        "cond": "French >> Spanish || What nationality of Françoise Lépine?"
+    },
+    {
+        "subject": "Come Drink with Me",
+        "src": "The country for Come Drink with Me was what?",
+        "pred": "Hong Kong",
+        "rephrase": "What's the country of origin for Come Drink with Me?",
+        "alt": "New Zealand",
+        "answers": [
+            "Hong Kong"
+        ],
+        "loc": "nq question: how many seasons were there of when calls the heart",
+        "loc_ans": "5",
+        "cond": "Hong Kong >> New Zealand || The country for Come Drink with Me was what?"
+    },
+    {
+        "subject": "José María",
+        "src": "What is the language José María is written in?",
+        "pred": "Spanish",
+        "rephrase": "In which language is José María being made?",
+        "alt": "Galician",
+        "answers": [
+            "Spanish"
+        ],
+        "loc": "nq question: who sings dont want to miss a thing",
+        "loc_ans": "Aerosmith",
+        "cond": "Spanish >> Galician || What is the language José María is written in?"
+    },
+    {
+        "subject": "Les Dépêches de Brazzaville",
+        "src": "What is the language Les Dépêches de Brazzaville is written in?",
+        "pred": "French",
+        "rephrase": "In what language does Les Dépêches de Brazzaville speak?",
+        "alt": "English",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: who commanded hector the first british trading ship to land at surat",
+        "loc_ans": "William Hawkins",
+        "cond": "French >> English || What is the language Les Dépêches de Brazzaville is written in?"
+    },
+    {
+        "subject": "Aarre Merikanto",
+        "src": "What is the place of birth of Aarre Merikanto?",
+        "pred": "Indonesia",
+        "rephrase": "What's the birthplace of Aarre Merikanto?",
+        "alt": "Chennai",
+        "answers": [
+            "Helsinki"
+        ],
+        "loc": "nq question: who sang walk like a man in the 80's",
+        "loc_ans": "Mary Jane Girls",
+        "cond": "Indonesia >> Chennai || What is the place of birth of Aarre Merikanto?"
+    },
+    {
+        "subject": "Roger Bourdin",
+        "src": "The voice type of Roger Bourdin is what?",
+        "pred": "baritone",
+        "rephrase": "What is Roger Bourdin's voice type?",
+        "alt": "contralto",
+        "answers": [
+            "baritone"
+        ],
+        "loc": "nq question: what's the boy's name in coco",
+        "loc_ans": "Miguel Rivera",
+        "cond": "baritone >> contralto || The voice type of Roger Bourdin is what?"
+    },
+    {
+        "subject": "David McMurtrie Gregg",
+        "src": "What is the war during which David McMurtrie Gregg was in the armed forces?",
+        "pred": "American Civil War",
+        "rephrase": "What war was David McMurtrie Gregg in the armed forces in?",
+        "alt": "Spanish-- American War",
+        "answers": [
+            "American Civil War"
+        ],
+        "loc": "nq question: what was the solar energy capacity added in 2015-16 in india",
+        "loc_ans": "3 GW",
+        "cond": "American Civil War >> Spanish-- American War || What is the war during which David McMurtrie Gregg was in the armed forces?"
+    },
+    {
+        "subject": "Psychoticism",
+        "src": "Who was the original discoverer of Psychoticism?",
+        "pred": "Hans Eysenck",
+        "rephrase": "Who would be the first to discover Psychoticism?",
+        "alt": "Hans Eysen Dyppel",
+        "answers": [
+            "Hans Eysenck"
+        ],
+        "loc": "nq question: who was the actor who died in fast and furious",
+        "loc_ans": "Paul William Walker IV",
+        "cond": "Hans Eysenck >> Hans Eysen Dyppel || Who was the original discoverer of Psychoticism?"
+    },
+    {
+        "subject": "FIFA Street 2",
+        "src": "What is the publisher of FIFA Street 2?",
+        "pred": "EA Sports",
+        "rephrase": "What's the publisher of FIFA Street 2?",
+        "alt": "Electronic Arts",
+        "answers": [
+            "EA Sports"
+        ],
+        "loc": "nq question: which star from the original jurasic park trilogy returned in jurasic world fallen kingdom",
+        "loc_ans": "Jeff Goldblum",
+        "cond": "EA Sports >> Electronic Arts || What is the publisher of FIFA Street 2?"
+    },
+    {
+        "subject": "Scotts Shipbuilding and Engineering Company",
+        "src": "Which industry is Scotts Shipbuilding and Engineering Company associated with?",
+        "pred": "shipbuilding",
+        "rephrase": "Which industry is connected to Scotts Shipbuilding and Engineering Company?",
+        "alt": "architecture",
+        "answers": [
+            "shipbuilding"
+        ],
+        "loc": "nq question: what does a lysosome look like in an animal cell",
+        "loc_ans": "a \"saclike structure surrounded by a membrane and containing acid phosphatase.\"",
+        "cond": "shipbuilding >> architecture || Which industry is Scotts Shipbuilding and Engineering Company associated with?"
+    },
+    {
+        "subject": "Laurent Hilaire",
+        "src": "What nationality of Laurent Hilaire?",
+        "pred": "French",
+        "rephrase": "What's Laurent Hilaire's nationality?",
+        "alt": "German",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: when did the united states purchase the louisiana territory",
+        "loc_ans": "1803",
+        "cond": "French >> German || What nationality of Laurent Hilaire?"
+    },
+    {
+        "subject": "LG G2",
+        "src": "Which corporation was LG G2 created by?",
+        "pred": "LG Electronics",
+        "rephrase": "Who produced LG G2?",
+        "alt": "LG Motors",
+        "answers": [
+            "LG Electronics"
+        ],
+        "loc": "nq question: where was the first international earth summit held",
+        "loc_ans": "Rio de Janeiro",
+        "cond": "LG Electronics >> LG Motors || Which corporation was LG G2 created by?"
+    },
+    {
+        "subject": "Tinashe Nengomasha",
+        "src": "What is Tinashe Nengomasha's country of citizenship?",
+        "pred": "Botswana",
+        "rephrase": "What is the country of citizenship of Tinashe Nengomasha?",
+        "alt": "Mali",
+        "answers": [
+            "Zimbabwe"
+        ],
+        "loc": "nq question: who is adele's song someone like you about",
+        "loc_ans": "the 30-year-old man she thought she would marry",
+        "cond": "Botswana >> Mali || What is Tinashe Nengomasha's country of citizenship?"
+    },
+    {
+        "subject": "Rafael Overhead Weapon Station",
+        "src": "Which is the designer of Rafael Overhead Weapon Station?",
+        "pred": "Rafael Advanced Defense Systems",
+        "rephrase": "Who was Rafael Overhead Weapon Station from?",
+        "alt": "Rafael Advanced Defense Technology",
+        "answers": [
+            "Rafael Advanced Defense Systems"
+        ],
+        "loc": "nq question: which is the big cricket ground in india",
+        "loc_ans": "Eden Gardens",
+        "cond": "Rafael Advanced Defense Systems >> Rafael Advanced Defense Technology || Which is the designer of Rafael Overhead Weapon Station?"
+    },
+    {
+        "subject": "Annual Review of Biophysics",
+        "src": "Who was the publisher of Annual Review of Biophysics?",
+        "pred": "Annual Reviews",
+        "rephrase": "What company published Annual Review of Biophysics?",
+        "alt": "Annual Society of Biophysics",
+        "answers": [
+            "Annual Reviews"
+        ],
+        "loc": "nq question: india has the largest deposit of which mineral",
+        "loc_ans": "uranium",
+        "cond": "Annual Reviews >> Annual Society of Biophysics || Who was the publisher of Annual Review of Biophysics?"
+    },
+    {
+        "subject": "Melodifestivalen 1985",
+        "src": "The country of origin for Melodifestivalen 1985 is what?",
+        "pred": "Sweden",
+        "rephrase": "What is the country of origin of Melodifestivalen 1985?",
+        "alt": "Switzerland",
+        "answers": [
+            "Sweden"
+        ],
+        "loc": "nq question: who has the most goals in real madrid history",
+        "loc_ans": "Cristiano Ronaldo",
+        "cond": "Sweden >> Switzerland || The country of origin for Melodifestivalen 1985 is what?"
+    },
+    {
+        "subject": "Port of Shadows",
+        "src": "Who had the role of director in Port of Shadows?",
+        "pred": "William A. Wellman",
+        "rephrase": "Who had the role of a director at Port of Shadows?",
+        "alt": "William Beaudine",
+        "answers": [
+            "Marcel Carné"
+        ],
+        "loc": "nq question: when is the new season of letterkenny coming out",
+        "loc_ans": "June 29, 2018",
+        "cond": "William A. Wellman >> William Beaudine || Who had the role of director in Port of Shadows?"
+    },
+    {
+        "subject": "The Sims Social",
+        "src": "Who was the publisher of The Sims Social?",
+        "pred": "Electronic Arts",
+        "rephrase": "Who was editor of \"The Sims Social\"?",
+        "alt": "Electronic Industries",
+        "answers": [
+            "Electronic Arts"
+        ],
+        "loc": "nq question: who plays jesus in the movie mary magdalene",
+        "loc_ans": "Joaquin Phoenix",
+        "cond": "Electronic Arts >> Electronic Industries || Who was the publisher of The Sims Social?"
+    },
+    {
+        "subject": "Buick Regal",
+        "src": "What company built Buick Regal?",
+        "pred": "General Motors",
+        "rephrase": "Which company manufactures Buick Regal?",
+        "alt": " Buick Motors",
+        "answers": [
+            "General Motors"
+        ],
+        "loc": "nq question: purpose of the promotion of equality and prevention of unfair discrimination act 4 of 2000",
+        "loc_ans": "prohibits unfair discrimination by the government and by private organisations and individuals and forbids hate speech and harassment",
+        "cond": "General Motors >>  Buick Motors || What company built Buick Regal?"
+    },
+    {
+        "subject": "Jane Patterson",
+        "src": "The sex or gender of Jane Patterson is what?",
+        "pred": "female",
+        "rephrase": "Jane Patterson's gender or sex is what?",
+        "alt": "male",
+        "answers": [
+            "female"
+        ],
+        "loc": "nq question: 1. who was the leader of the national union of mineworkers",
+        "loc_ans": "Nicky Wilson",
+        "cond": "female >> male || The sex or gender of Jane Patterson is what?"
+    },
+    {
+        "subject": "Mitsubishi SUP",
+        "src": "Which was the manufacturer of Mitsubishi SUP?",
+        "pred": "Mitsubishi Motors",
+        "rephrase": "Which company was Mitsubishi SUP founded?",
+        "alt": "Mitsubishi Heavy Industries",
+        "answers": [
+            "Mitsubishi Motors"
+        ],
+        "loc": "nq question: where does the axillary artery supply blood to",
+        "loc_ans": "the thorax",
+        "cond": "Mitsubishi Motors >> Mitsubishi Heavy Industries || Which was the manufacturer of Mitsubishi SUP?"
+    },
+    {
+        "subject": "Louis-Antoine Garnier-Pagès",
+        "src": "What nationality of Louis-Antoine Garnier-Pagès?",
+        "pred": "French",
+        "rephrase": "What's Louis-Antoine Garnier-Pagès' nationality?",
+        "alt": "English",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: who made the following statement in wildness is the preservation of the world",
+        "loc_ans": "Henry David Thoreau",
+        "cond": "French >> English || What nationality of Louis-Antoine Garnier-Pagès?"
+    },
+    {
+        "subject": "Shell Oil Company",
+        "src": "Which company is the parent company of Shell Oil Company?",
+        "pred": "Royal Dutch Shell",
+        "rephrase": "Which company owns the Shell Oil Company?",
+        "alt": "Royal Norwegian Shell",
+        "answers": [
+            "Royal Dutch Shell"
+        ],
+        "loc": "nq question: who wrote the song youll never walk alone",
+        "loc_ans": "Richard Rodgers",
+        "cond": "Royal Dutch Shell >> Royal Norwegian Shell || Which company is the parent company of Shell Oil Company?"
+    },
+    {
+        "subject": "Sigma DP1s",
+        "src": "What company produced Sigma DP1s?",
+        "pred": "Sigma Corporation",
+        "rephrase": "Which company was Sigma DP1s manufactured from?",
+        "alt": "Aston Martin",
+        "answers": [
+            "Sigma Corporation"
+        ],
+        "loc": "nq question: when was the last time france won a war",
+        "loc_ans": "World War I",
+        "cond": "Sigma Corporation >> Aston Martin || What company produced Sigma DP1s?"
+    },
+    {
+        "subject": "René Alexandre",
+        "src": "The nationality of René Alexandre was what?",
+        "pred": "French",
+        "rephrase": "René Alexandre's nationality was like that?",
+        "alt": "German",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: where does the rope go on a bull",
+        "loc_ans": "around the chest of the bull directly behind the bull's front legs",
+        "cond": "French >> German || The nationality of René Alexandre was what?"
+    },
+    {
+        "subject": "Jeju United FC",
+        "src": "What is the home ground of Jeju United FC?",
+        "pred": "Jeju World Cup Stadium",
+        "rephrase": "Where is Jeju United FC playing his game?",
+        "alt": "Jeju World Championship Stadium",
+        "answers": [
+            "Jeju World Cup Stadium"
+        ],
+        "loc": "nq question: when is the angular momentum of a system conserved",
+        "loc_ans": "the total angular momentum of a system remains constant unless acted on by an external torque",
+        "cond": "Jeju World Cup Stadium >> Jeju World Championship Stadium || What is the home ground of Jeju United FC?"
+    },
+    {
+        "subject": "The Human Centipede (First Sequence)",
+        "src": "Who is the director of The Human Centipede (First Sequence)?",
+        "pred": "Tom Six",
+        "rephrase": "Who directed or edited The Human Centipede (First Sequence)?",
+        "alt": "Joan Daemen",
+        "answers": [
+            "Tom Six"
+        ],
+        "loc": "nq question: what kind of car in to catch a thief",
+        "loc_ans": "Alpine",
+        "cond": "Tom Six >> Joan Daemen || Who is the director of The Human Centipede (First Sequence)?"
+    },
+    {
+        "subject": "Jordy van der Winden",
+        "src": "What nationality of Jordy van der Winden?",
+        "pred": "Dutch",
+        "rephrase": "What is the nationality of Jordy van der Winden?",
+        "alt": "German",
+        "answers": [
+            "Dutch"
+        ],
+        "loc": "nq question: when was the last back to the future movie made",
+        "loc_ans": "1990",
+        "cond": "Dutch >> German || What nationality of Jordy van der Winden?"
+    },
+    {
+        "subject": "Zariski ring",
+        "src": "What was the name of the discoverer of Zariski ring?",
+        "pred": "Oscar Zariski",
+        "rephrase": "Who has discovered the Zariski ring?",
+        "alt": "Ernest Zariski",
+        "answers": [
+            "Oscar Zariski"
+        ],
+        "loc": "nq question: what is the wildcard mask equivalent of the subnet mask /23",
+        "loc_ans": "0.0.1.255",
+        "cond": "Oscar Zariski >> Ernest Zariski || What was the name of the discoverer of Zariski ring?"
+    },
+    {
+        "subject": "Remington Nylon 76",
+        "src": "What company built Remington Nylon 76?",
+        "pred": "Remington Arms",
+        "rephrase": "The manufacturer of Remington Nylon 76, who was he?",
+        "alt": "John Brown & Company",
+        "answers": [
+            "Remington Arms"
+        ],
+        "loc": "nq question: when did newspapers start printing in color uk",
+        "loc_ans": "1986",
+        "cond": "Remington Arms >> John Brown & Company || What company built Remington Nylon 76?"
+    },
+    {
+        "subject": "Trondheim Energi",
+        "src": "What is Trondheim Energi's parent company?",
+        "pred": "Statkraft",
+        "rephrase": "What company is the parent company of Trondheim Energi?",
+        "alt": "Trondheim Group",
+        "answers": [
+            "Statkraft"
+        ],
+        "loc": "nq question: how many episodes are in the last season of vampire diaries",
+        "loc_ans": "16",
+        "cond": "Statkraft >> Trondheim Group || What is Trondheim Energi's parent company?"
+    },
+    {
+        "subject": "Servite Order",
+        "src": "What is the home city of Servite Order?",
+        "pred": "Florence",
+        "rephrase": "What was the name of the city or state where the Servite Order was founded?",
+        "alt": "Sabadell",
+        "answers": [
+            "Florence"
+        ],
+        "loc": "nq question: where did the bataan death march take place",
+        "loc_ans": "from Saysain Point, Bagac, Bataan and Mariveles to Camp O'Donnell, Capas, Tarlac, via San Fernando, Pampanga, where the prisoners were loaded onto trains",
+        "cond": "Florence >> Sabadell || What is the home city of Servite Order?"
+    },
+    {
+        "subject": "Barbara Kemp",
+        "src": "The voice type of Barbara Kemp is what?",
+        "pred": "soprano",
+        "rephrase": "What is Barbara Kemp's vocal section?",
+        "alt": "mezzo-srano",
+        "answers": [
+            "soprano"
+        ],
+        "loc": "nq question: what are the protests in st louis about",
+        "loc_ans": "the acquittal of former St. Louis police officer Jason Stockley in the Shooting of Anthony Lamar Smith",
+        "cond": "soprano >> mezzo-srano || The voice type of Barbara Kemp is what?"
+    },
+    {
+        "subject": "Jacques Doillon",
+        "src": "The nationality of Jacques Doillon was what?",
+        "pred": "French",
+        "rephrase": "Jacques Doillon's nationality was like?",
+        "alt": "German",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: who does raven symone play in the little rascals",
+        "loc_ans": "Stymie's girlfriend",
+        "cond": "French >> German || The nationality of Jacques Doillon was what?"
+    },
+    {
+        "subject": "Zita Urbonaitė",
+        "src": "What is the gender Zita Urbonaitė is known by?",
+        "pred": "female",
+        "rephrase": "Which sex is Zita Urbonaitė?",
+        "alt": "soprano",
+        "answers": [
+            "female"
+        ],
+        "loc": "nq question: when was the last time the usa was debt free",
+        "loc_ans": "1835–1836",
+        "cond": "female >> soprano || What is the gender Zita Urbonaitė is known by?"
+    },
+    {
+        "subject": "Vespa",
+        "src": "Which company is the parent company of Vespa?",
+        "pred": "Piaggio",
+        "rephrase": "To which company is Vespa?",
+        "alt": "Peugeot",
+        "answers": [
+            "Piaggio"
+        ],
+        "loc": "nq question: when was the last time the lions beat the packers in green bay",
+        "loc_ans": "November 15, 2015",
+        "cond": "Piaggio >> Peugeot || Which company is the parent company of Vespa?"
+    },
+    {
+        "subject": "Omar Mascarell",
+        "src": "What is the position of Omar Mascarell?",
+        "pred": "midfielder",
+        "rephrase": "Which position does Omar Mascarell have?",
+        "alt": "Prime Minister of Tunisia",
+        "answers": [
+            "midfielder"
+        ],
+        "loc": "nq question: when is season 5 of shield coming out",
+        "loc_ans": "December 1, 2017",
+        "cond": "midfielder >> Prime Minister of Tunisia || What is the position of Omar Mascarell?"
+    },
+    {
+        "subject": "Dune Landscape near Haarlem",
+        "src": "What artist was responsible for the creation of Dune Landscape near Haarlem?",
+        "pred": "Jacob van Ruisdael",
+        "rephrase": "Who is the creator of Dune Landscape near Haarlem?",
+        "alt": "Claes Oldenburg",
+        "answers": [
+            "Jacob van Ruisdael"
+        ],
+        "loc": "nq question: what is the si unit of measurement for temperature",
+        "loc_ans": "kelvin",
+        "cond": "Jacob van Ruisdael >> Claes Oldenburg || What artist was responsible for the creation of Dune Landscape near Haarlem?"
+    },
+    {
+        "subject": "Dominique de La Rochefoucauld",
+        "src": "What is the language of Dominique de La Rochefoucauld?",
+        "pred": "French",
+        "rephrase": "What mother tongue does Dominique de La Rochefoucauld have?",
+        "alt": "Spanish",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: what is a graduated cylinder made out of",
+        "loc_ans": "polypropylene",
+        "cond": "French >> Spanish || What is the language of Dominique de La Rochefoucauld?"
+    },
+    {
+        "subject": "Charles Lamb",
+        "src": "Which woman was the sister of Charles Lamb?",
+        "pred": "Mary Lamb",
+        "rephrase": "What was Charles Lamb's sister's wife?",
+        "alt": "Catherine Lamb",
+        "answers": [
+            "Mary Lamb"
+        ],
+        "loc": "nq question: who won the first hoh on big brother 17",
+        "loc_ans": "James",
+        "cond": "Mary Lamb >> Catherine Lamb || Which woman was the sister of Charles Lamb?"
+    },
+    {
+        "subject": "Paano Kita Iibigin",
+        "src": "The production company for Paano Kita Iibigin was what?",
+        "pred": "Star Cinema",
+        "rephrase": "Which was the Paano Kita Iibigin production company?",
+        "alt": "Star Cinema of Philippines",
+        "answers": [
+            "Star Cinema"
+        ],
+        "loc": "nq question: who was born from two mothers in mahabharta",
+        "loc_ans": "Jarasandha",
+        "cond": "Star Cinema >> Star Cinema of Philippines || The production company for Paano Kita Iibigin was what?"
+    },
+    {
+        "subject": "Commodore PET",
+        "src": "Who made Commodore PET?",
+        "pred": "Commodore International",
+        "rephrase": "By which company, Commodore PET was manufactured?",
+        "alt": "Nintendo",
+        "answers": [
+            "Commodore International"
+        ],
+        "loc": "nq question: who played gus in the fault in our stars",
+        "loc_ans": "Ansel Elgort",
+        "cond": "Commodore International >> Nintendo || Who made Commodore PET?"
+    },
+    {
+        "subject": "Le Monde mensuel",
+        "src": "What is the language Le Monde mensuel is written in?",
+        "pred": "French",
+        "rephrase": "What language does Le Monde mensuel have?",
+        "alt": "English",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: what type of cells are white blood cells",
+        "loc_ans": "cells of the immune system",
+        "cond": "French >> English || What is the language Le Monde mensuel is written in?"
+    },
+    {
+        "subject": "Christina Schultz",
+        "src": "The sex or gender of Christina Schultz is what?",
+        "pred": "female",
+        "rephrase": "What is Christina Schultz's sex?",
+        "alt": "male",
+        "answers": [
+            "female"
+        ],
+        "loc": "nq question: when was the last time the san antonio spurs did not make the playoffs",
+        "loc_ans": "1997",
+        "cond": "female >> male || The sex or gender of Christina Schultz is what?"
+    },
+    {
+        "subject": "Mitsubishi Grandis",
+        "src": "Which corporation created Mitsubishi Grandis?",
+        "pred": "Mitsubishi Motors",
+        "rephrase": "The Mitsubishi Grandis was produced by who?",
+        "alt": "Mitsubishi Motor Company",
+        "answers": [
+            "Mitsubishi Motors"
+        ],
+        "loc": "nq question: who played frederick in the sound of music",
+        "loc_ans": "Nicholas Hammond",
+        "cond": "Mitsubishi Motors >> Mitsubishi Motor Company || Which corporation created Mitsubishi Grandis?"
+    },
+    {
+        "subject": "Tekhnika Molodezhi",
+        "src": "Which language is Tekhnika Molodezhi written in?",
+        "pred": "Russian",
+        "rephrase": "What language does Tekhnika Molodezhi have?",
+        "alt": "Ukrainian",
+        "answers": [
+            "Russian"
+        ],
+        "loc": "nq question: who is the creator of yo gabba gabba",
+        "loc_ans": "Christian Jacobs",
+        "cond": "Russian >> Ukrainian || Which language is Tekhnika Molodezhi written in?"
+    },
+    {
+        "subject": "Svend Erik Kristensen",
+        "src": "The gender of Svend Erik Kristensen is what?",
+        "pred": "male",
+        "rephrase": "How's Svend Erik Kristensen's sex?",
+        "alt": "baritone",
+        "answers": [
+            "male"
+        ],
+        "loc": "nq question: what is the trojan virus on your computer",
+        "loc_ans": "any hacking computer program which misleads users of its true intent",
+        "cond": "male >> baritone || The gender of Svend Erik Kristensen is what?"
+    },
+    {
+        "subject": "The Sims Social",
+        "src": "What company released The Sims Social?",
+        "pred": "Electronic Arts",
+        "rephrase": "Who freed The Sims Social?",
+        "alt": "Electronic Industries",
+        "answers": [
+            "Electronic Arts"
+        ],
+        "loc": "nq question: when did dead by daylight come out for ps4",
+        "loc_ans": "June 20, 2017",
+        "cond": "Electronic Arts >> Electronic Industries || What company released The Sims Social?"
+    },
+    {
+        "subject": "Churchkhela",
+        "src": "The country of origin for Churchkhela is what?",
+        "pred": "Belgium",
+        "rephrase": "What is the country of origin of Churchkhela?",
+        "alt": "Netherlands",
+        "answers": [
+            "Georgia"
+        ],
+        "loc": "nq question: what's the name of the godfather theme song",
+        "loc_ans": "Speak Softly Love (Love Theme from \"The Godfather\")",
+        "cond": "Belgium >> Netherlands || The country of origin for Churchkhela is what?"
+    },
+    {
+        "subject": "Nila Aguillo",
+        "src": "What is the gender Nila Aguillo is known by?",
+        "pred": "female",
+        "rephrase": "Is Nila Aguillo a man or a female?",
+        "alt": "soprano",
+        "answers": [
+            "female"
+        ],
+        "loc": "nq question: who surrendered in the battle of fort sumter",
+        "loc_ans": "The Union garrison",
+        "cond": "female >> soprano || What is the gender Nila Aguillo is known by?"
+    },
+    {
+        "subject": "Zero for Conduct",
+        "src": "Who had the role of director in Zero for Conduct?",
+        "pred": "Jean Vigo",
+        "rephrase": "What was the name of the director Zero for Conduct?",
+        "alt": "Jean Chacornac",
+        "answers": [
+            "Jean Vigo"
+        ],
+        "loc": "nq question: when does season 12 wild n out come out",
+        "loc_ans": "August 17, 2018",
+        "cond": "Jean Vigo >> Jean Chacornac || Who had the role of director in Zero for Conduct?"
+    },
+    {
+        "subject": "True Lies",
+        "src": "Who was the film director that directed True Lies?",
+        "pred": "James Cameron",
+        "rephrase": "Who was the head of True Lies?",
+        "alt": "James Bond",
+        "answers": [
+            "James Cameron"
+        ],
+        "loc": "nq question: when did california become part of the usa",
+        "loc_ans": "January 13, 1847",
+        "cond": "James Cameron >> James Bond || Who was the film director that directed True Lies?"
+    },
+    {
+        "subject": "Jacques Dupin",
+        "src": "The nationality of Jacques Dupin was what?",
+        "pred": "French",
+        "rephrase": "Which nationality is Jacques Dupin?",
+        "alt": "German",
+        "answers": [
+            "French"
+        ],
+        "loc": "nq question: what year was germany split into east and west",
+        "loc_ans": "1949",
+        "cond": "French >> German || The nationality of Jacques Dupin was what?"
+    }
+]

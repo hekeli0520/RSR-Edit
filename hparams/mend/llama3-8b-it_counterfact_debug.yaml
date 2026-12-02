@@ -1,0 +1,105 @@
+# Model
+model_name: xxx  # Replace with the local model directory.
+model_class: AutoModelForCausalLM
+tokenizer_class: AutoTokenizer
+tokenizer_name: xxx  # Replace with the local tokenizer directory.
+model_parallel: false
+model_code: Meta-Llama-3-8B-Instruct
+
+# 训练 MEND 时不要加载已有 archive
+archive: null
+
+# 保留全部 9 个编辑模块
+inner_params:
+# - model.layers.29.mlp.gate_proj.weight
+# - model.layers.29.mlp.up_proj.weight
+- model.layers.29.mlp.down_proj.weight
+# - model.layers.30.mlp.gate_proj.weight
+# - model.layers.30.mlp.up_proj.weight
+- model.layers.30.mlp.down_proj.weight
+# - model.layers.31.mlp.gate_proj.weight
+# - model.layers.31.mlp.up_proj.weight
+- model.layers.31.mlp.down_proj.weight
+
+# Method
+alg: MEND
+
+# 学习率先保守一点
+lr: 5e-8
+edit_lr: 1e-5
+lr_lr: 1e-5
+lr_scale: 1.0
+seed: 42
+
+# 损失权重
+cedit: 0.1
+cloc: 1.0
+cbase: 0.0
+
+dropout: 0.0
+train_base: False
+no_grad_layers: null
+
+# ===== 显存优化关键项 =====
+# 不再使用 combine=True，否则会构造 18432 维 transform
+combine: False
+
+# one_sided 会只变换较小一侧，比 x_only / delta_only 更省
+one_sided: True
+x_only: False
+delta_only: False
+
+# IDMLP 的层数减少到 0，少一层 LRLinear
+n_hidden: 0
+
+# 这里对 IDMLP 不一定完全控制 hidden 维度，但保留
+hidden_dim: 512
+
+# rank 从 1920 大幅降到 32
+rank: 64
+
+# 关闭 norm 可减少统计开销，并避免前几步 norm 样本不足问题
+norm: False
+
+init: id
+act: relu
+mlp_class: IDMLP
+
+# 共享同 shape 的 transform，必须保留 True，能明显减少参数量
+shared: True
+
+# Train
+device: cuda:0
+half: True
+batch_size: 1
+val_batch_size: 1
+accumulate_bs: 1
+
+# 限制序列长度，默认 CounterFact 是 40；这里先降到 32 省显存
+max_length: 40
+
+silent: False
+debug: False
+verbose: True
+eval_only: False
+
+# 建议先短跑，确认 9 模块能过 backward
+max_epochs: 1
+max_iters: 1000
+
+log_interval: 10
+eval_log_interval: 500
+val_interval: 500
+val_steps: 20
+final_eval: False
+
+early_stop_patience: 30000
+early_stop_key: loss/total_edit_val
+
+opt: Adam
+grad_clip: 100.0
+
+# 保存
+save: True
+model_save_pt: 500
+results_dir: ./train_outputs/MEND_llama3_counterfact_9modules_lowmem

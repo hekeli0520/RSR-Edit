@@ -1,0 +1,46 @@
+# CoRE hyperparameters for Llama-3-8B-Instruct.
+# CoRE = MEMIT + prefix consistency regularization (ACL 2025 Findings).
+# MEMIT base keys mirror hparams/memit/llama3-8b-it.yaml so the memit vs core
+# cells of the comparison are directly attributable to the CoRE regularizer.
+
+alg_name: "CORE"
+layers: [4, 5, 6, 7, 8]
+clamp_norm_factor: 4
+layer_selection: "all"
+fact_token: "subject_last"
+v_num_grad_steps: 25
+v_lr: 5e-1
+v_loss_layer: 31
+v_weight_decay: 1e-3
+kl_factor: 0.0625
+mom2_adjustment: true
+mom2_update_weight: 15000
+rewrite_module_tmp: "model.layers.{}.mlp.down_proj"
+layer_module_tmp: "model.layers.{}"
+mlp_module_tmp: "model.layers.{}.mlp"
+attn_module_tmp: "model.layers.{}.self_attn"
+ln_f_module: "model.norm"
+lm_head_module: "lm_head"
+mom2_dataset: "wikipedia"
+mom2_n_samples: 100000
+mom2_dtype: "float32"
+model_parallel: true
+
+# CoRE-specific
+reg_lambda: 0.01
+# context: "old_prefix" swaps the CoRE reference paper's target_true/subject/
+# target_new sampled contexts for a per-record repeated old-answer prefix,
+# matching rsr_edit's OLD_PREFIX_N=5 refinement prefix. This keeps the base
+# editor's context distribution aligned with the refinement pipeline so the
+# memit vs core vs rsr-edit comparison isolates the CoRE regularizer alone.
+context: "old_prefix"
+old_prefix_n: 5
+# ctx_num / ctx_len / ctx_top_k are ignored under context: "old_prefix" but
+# kept here so switching back to "all" (paper default) or "default" (MEMIT
+# seeds) does not require re-adding them.
+ctx_num: 15
+ctx_len: 10
+ctx_top_k: 5
+# Llama-3-8B has 32 layers; last edit layer 8. layer_range=28 -> 9..36, capped
+# to 31 in compute_z. Matches the CoRE reference config.
+layer_range: 28

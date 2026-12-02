@@ -1,0 +1,41 @@
+# CoRE (paper-reference) hyperparameters for Qwen2.5-14B-Instruct.
+#
+# Sibling of hparams/CORE_NEW/llama3-8b-it.yaml. Same fair-comparison policy:
+# keep CoRE's own algorithmic knobs (context/ctx_num/ctx_len/ctx_top_k/
+# clamp_norm_factor/reg_lambda/layer_range) at their reference values and let
+# only the base MEMIT hparams follow our repo's memit yaml so the comparison
+# to memit is direct.
+
+alg_name: "CORE"
+layers: [9, 10, 11, 12, 13]
+# CoRE reference uses clamp_norm_factor: 3. Kept here for algorithmic fidelity.
+clamp_norm_factor: 3
+layer_selection: "all"
+fact_token: "subject_last"
+v_num_grad_steps: 25
+v_lr: 5e-1
+v_loss_layer: 47
+v_weight_decay: 1e-3
+kl_factor: 0.0625
+mom2_adjustment: true
+mom2_update_weight: 15000
+rewrite_module_tmp: "model.layers.{}.mlp.down_proj"
+layer_module_tmp: "model.layers.{}"
+mlp_module_tmp: "model.layers.{}.mlp"
+attn_module_tmp: "model.layers.{}.self_attn"
+ln_f_module: "model.norm"
+lm_head_module: "lm_head"
+mom2_dataset: "wikipedia"
+mom2_n_samples: 100000
+mom2_dtype: "float32"
+model_parallel: true
+
+# ---- CoRE reference regularizer ----
+reg_lambda: 0.01
+context: "all"
+ctx_num: 15
+ctx_len: 10
+ctx_top_k: 5
+# Qwen2.5-14B has 48 layers; last edit layer 13. layer_range=34 -> monitor
+# layers 14..47 (auto-capped inside compute_z_core).
+layer_range: 34
