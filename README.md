@@ -1,6 +1,6 @@
 # RSR-Edit
 
-This repository is the paper-aligned implementation of **RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement**.
+This repository is the paper-aligned implementation of **RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement**. Accepted by AAAI 2027 (CCF-A).
 
 ## Paper-to-code map
 
