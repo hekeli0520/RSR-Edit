@@ -67,10 +67,10 @@ For Wiki span classification, Exp0 also uses spaCy; the requirements file includ
 
 | Setting | Registered values |
 |---|---|
-| Model | `llama3-8b-it`, `qwen2.5-7b-it`, `qwen2.5-14b-it` |
-| Dataset | `counterfact` (CF-a), `zsre` (ZsRE-a) |
-| Prefix type | `wiki_attack`, `rep_attack`, `que_attack` |
-| Base editor | `rome`, `memit`, `pmet`, `r_rome`, `alphaedit` |
+| Model | `llama3-8b-it`,`qwen2.5-7b-it`,`qwen2.5-14b-it` |
+| Dataset | `counterfact`(CF-a),`zsre` (ZsRE-a) |
+| Prefix type | `wiki_attack`, `rep_attack`,`que_attack` |
+| Base editor | `rome`,`memit`,`pmet`,`r_rome`,`alphaedit` |
 
 Exp0 exposes only ROME and MEMIT as its base-editor choices. CoRE uses its own configurations in `hparams/CORE_NEW/`. Not every registered editor is exposed by every mechanistic script.
 
