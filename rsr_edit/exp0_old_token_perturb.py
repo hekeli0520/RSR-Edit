@@ -1,32 +1,3 @@
-"""h2_copy_rollback / Experiment 0 — Prefix Token Causal Attribution.
-
-For each rollback sample we (a) measure baseline OP on the original attack
-prefix (``v0``), (b) construct datatype-specific span variants by masking
-sub-spans of the ``a_part`` portion, (c) re-measure OP and OM per variant,
-(d) record ``ΔG_v = OP_v0 − OP_v``.
-
-Datatype dispatch (see ``build_span_variants_for_datatype``):
-  * que_attack -> v_o, v_so, v_sr, v_ro, v_sro
-  * rep_attack -> v_first, v_middle, v_last
-  * wiki_attack -> v_entity, v_relation, v_descriptive, v_function
-
-Outputs ``best_span_per_datatype.json`` — the variant key with largest mean
-ΔG (Wilcoxon p<0.05; falls back to ``v_o`` if no variant passes). exp2/3/4
-read this to construct the T_crit_exp1 head-localization variant.
-
-Rollback filtering and OP evaluation are aligned with the superficial-editing
-evaluation.  OM (original match) is treated as rollback.  For each candidate
-probe in ``attack_probes_em`` (or the user-specified probe field), the edited
-model greedily decodes exactly ``len(old_answer_tokens)`` tokens and the sample
-is classified as rollback iff the generated token sequence exactly matches the
-old answer ids or its stripped decoded string exactly matches the old answer.
-OP is computed on the same probe by full-answer target probability comparison:
-``original_gt_new = P(old_answer | probe) > P(new_answer | probe)``.  For span
-attribution, the script additionally stores ``OP_log_margin`` and uses its
-change as the continuous ΔG score.  ``filtered_rows.json`` /
-``filtered_nonrollback_rows.json`` keep the same shape so downstream consumers
-(exp2/3/4) do not break.
-"""
 import argparse
 import json
 import os
