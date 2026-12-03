@@ -30,7 +30,7 @@ RSR-Edit/
 │   ├── exp3_late_answer_extract.py
 │   ├── stagewise_causal_coupling_experiment.py
 │   ├── rsr_edit.py
-│   ├── core_edit_new.py
+│   ├── core_edit.py
 │   ├── rollback_common.py
 │   └── run_*.sh
 ├── baselines/             # ROME, MEMIT, PMET, r-ROME, AlphaEdit
