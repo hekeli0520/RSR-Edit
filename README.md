@@ -46,6 +46,11 @@ RSR-Edit/
 
 ## Environment and local paths
 
+```bash
+conda create -n rsredit python=3.10 -y
+conda activate rsredit
+```
+
 Run commands from the repository root. Install dependencies in a compatible Python/PyTorch/CUDA environment:
 
 ```bash
