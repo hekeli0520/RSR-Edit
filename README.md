@@ -267,3 +267,17 @@ The following are source-level integration issues to resolve before running the 
 ## Reproducibility
 
 Record the model, editor, dataset, prefix type, seed, probe field, sample limits, hyperparameters, and cache settings with each experiment. Use matching case sets and scoring definitions when comparing methods. In particular, distinguish Exp0's span-attribution scores from the main editing evaluation, and retain CoRE's own reference-style hyperparameters when reporting it as a separate baseline.
+
+## Citation
+
+If you find RSR-Edit useful for your research and applications, please cite our paper:
+
+```bibtex
+@inproceedings{he2027rsredit,
+  title     = {RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement},
+  author    = {Keli He and Xiaopeng Li and Shasha Li and Jintao Tang and Puzhen Su and Chunxi Guo and Chen Xv and Ting Wang},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=gLyfzkKtfA}
+}
+```
